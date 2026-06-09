@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <link rel="stylesheet" href="style.css">
+      <script src="app.js" defer></script>
+    <title>Projects</title>
+</head>
+<body>
+    <div id="nav-placeholder"></div>
+
+    <main>
+        <div class="page-header">
+            <p class="page-tag">Selected Work</p>
+            <h1>Projects</h1>
+            <p> A  selection  of design and development projects spanning UI/UX, branding, and creative technology.</p>
+        </div>
+
+
+    </ul>
+    <div class="projects-grid">
+        <!-- Project 1 -->
+         <div class="project-card">
+            <div class="project-thumb"> <img src="images/Projects/1.png" alt="Project 1"> </div>
+            <div class="project-info">
+          <p class="project-cat">UI / UX</p>
+          <h2>PuseBank Mobile App Redesign</h2>
+          <p>A redesign of a mobile banking app focusing on improving accessibility, navigation clarity, and reducing user frustration during online transactions. Includes wireframes, user flows, usability testing, and a modern visual interface system.</p>
+          <div class="tool-tags">
+            <span class="tool-tag">Figma</span>
+            <span class="tool-tag">JavaScript</span>
+            <span class="tool-tag">HTML</span>
+            <span class="tool-tag">CSS</span>
+            <span class="tool-tag">Adobe Illustrator</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+          <div class="project-thumb"> <img src="images/Projects/2.png" alt="Project 2"> </div>
+        <div class="project-info">
+          <p class="project-cat">UI / UX</p>
+          <h2>NovaFit Wellness Dashboard</h2>
+          <p>A responsive fitness dashboard design for young professionals wanting a cleaner way to track workouts, sleep cycles, and nutrition. Focuses on minimalist interface design, interactive data visualisation, and mobile-first layouts.</p>
+          <div class="tool-tags">
+            <span class="tool-tag">Figma</span>
+            <span class="tool-tag">JavaScript</span>
+            <span class="tool-tag">HTML</span>
+            <span class="tool-tag">CSS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+   
+          <div class="project-thumb"> <img src="images/Projects/3.png" alt="Project 3"> </div>
+        
+        <div class="project-info">
+          <p class="project-cat">Web Development · Visual Storytelling</p>
+          <h2>Creative Agency Case Study Experience</h2>
+          <p>A highly visual interactive case study website created for a fictional design agency. Features experimental layouts, motion interactions, typography systems, and immersive storytelling designed to appeal to creative directors.</p>
+          <div class="tool-tags">
+            <span class="tool-tag">JavaScript</span>
+            <span class="tool-tag">HTML</span>
+            <span class="tool-tag">CSS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card">
+         <div class="project-thumb"> <img src="images/Projects/4.png" alt="Project 4"> </div>
+        <div class="project-info">
+          <p class="project-cat">Web Development</p>
+          <h2>Local Business Booking Website</h2>
+          <p>A responsive booking and information website for a local business client. Focuses on professional online presence, clear navigation, mobile responsiveness, service showcase, and an easy-to-use contact and booking system.</p>
+          <div class="tool-tags">
+            <span class="tool-tag">JavaScript</span>
+            <span class="tool-tag">HTML</span>
+            <span class="tool-tag">CSS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Amogelang Phasha. All rights reserved.</p>
+    <nav style="display:flex;gap:20px;">
+      <a class="nav-link" href="home.html">Home</a>
+      <a class="nav-link" href="CaseStudy.html">Case Study</a>
+      <a class="nav-link" href="ContactInfo.html">Contact</a>
+    </nav>
+  </footer>
+<script>
+  document.querySelectorAll('.project-thumb').forEach(thumb => {
+    thumb.addEventListener('click', () => {
+      thumb.classList.toggle('zoomed');
+    });
+  });
+</script>
+
+</body>
+</html>

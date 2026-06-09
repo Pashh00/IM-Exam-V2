@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+     <script src="app.js" defer></script>
+    <title>Contact - Amogelang Phasha</title>
+</head>
+<body>
+    <div id="nav-placeholder"></div>
+
+    <main>
+        <div class="page-header">
+            <p class="page-tag"> Get In Touch</p>
+            <h1>Let's work together</h1>
+            <p> Whether you're looking for a designer, a developer, or both, I'd love to hear about your project</p>
+        </div>
+
+   <div class="contact-grid">
+      <!-- Form -->
+      <div class="contact-col">
+        <h2>Send a message</h2>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell me about your project…" required></textarea>
+        </div>
+        <button class="btn-primary" onclick="handleSubmit()">Send message</button>
+      </div>
+
+      <!-- Info -->
+      <div class="contact-col">
+        <h2>Contact details</h2>
+        <ul class="contact-info-list">
+          <li>
+            <strong>Email</strong>
+            <a class="chip" id = "social-link" href="mailto:amophasha3@gmail.com">amophasha3@gmail.com</a>
+          </li>
+          <li>
+            <strong>Location</strong>
+            <a class="chip" id = "social-link" href="https://www.google.com/maps/dir//University+of+the+Witwatersrand,+Johannesburg,+1+Jan+Smuts+Ave,+Braamfontein,+Johannesburg,+2017/@-26.1881856,28.0363008,14z/data=!4m8!4m7!1m0!1m5!1m1!1s0x1e953db5fe719e79:0x9d63b2d3be70f8ba!2m2!1d28.0304471!2d-26.1928628?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D">Johannesburg, South Africa</a>
+          </li>
+          <li>
+            <strong>LinkedIn</strong>
+            <a class = "chip" id="social-link" href="https://www.linkedin.com/in/amogelang-phasha-2788742b1/" target="_blank">linkedin.com/in/amogelangphasha</a>
+          </li>
+          <li>
+            <strong>Instagram</strong>
+            <a class = "chip" id = "social-link" href="https://www.instagram.com/art.by.pashh?igsh=MXZ6MDV1bXZlbHpvbA==" target="_blank">@art.by.pashh</a>
+          </li>
+          <li>
+            <strong>CV</strong>
+            <a class = "btn-primary" id = "CV-btn" href="Doc/Amogelang Phasha, CV-2 2.pdf" download>Download PDF</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Amogelang Phasha. All rights reserved.</p>
+    <nav style="display:flex;gap:20px;">
+      <a class="nav-link" href="home.html">Home</a>
+      <a class="nav-link" href="Projects.html">Projects</a>
+      <a class="nav-link" href="CaseStudy.html">Case Study</a>
+    </nav>
+  </footer>
+
+  </body>
+</html>
